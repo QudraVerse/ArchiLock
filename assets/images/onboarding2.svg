@@ -1,0 +1,19 @@
+<svg width="168" height="106" viewBox="0 0 168 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="39.292" y="10.8679" width="60" height="96" rx="11" transform="rotate(-10 39.292 10.8679)" fill="#FFFFFC" stroke="#181927" stroke-width="4"/>
+    <rect x="67.9622" y="0.449053" width="60" height="96" rx="11" transform="rotate(10 67.9622 0.449053)" fill="#FFFFFC" stroke="#181927" stroke-width="4"/>
+    <rect x="54" y="5" width="60" height="96" rx="11" fill="#FFFFFC" stroke="#181927" stroke-width="4"/>
+    <path d="M91.8286 48.0707H75.8286C74.724 48.0707 73.8286 48.9662 73.8286 50.0707V60.0707C73.8286 61.1753 74.724 62.0707 75.8286 62.0707H91.8286C92.9332 62.0707 93.8286 61.1753 93.8286 60.0707V50.0707C93.8286 48.9662 92.9332 48.0707 91.8286 48.0707Z" stroke="#181927" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M87.8286 62.0707V46.0707C87.8286 45.5403 87.6179 45.0316 87.2428 44.6565C86.8678 44.2815 86.359 44.0707 85.8286 44.0707H81.8286C81.2982 44.0707 80.7895 44.2815 80.4144 44.6565C80.0393 45.0316 79.8286 45.5403 79.8286 46.0707V62.0707" stroke="#181927" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g clip-path="url(#clip0_273_1271)">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M165.75 53C165.75 58.3848 161.385 62.75 156 62.75C150.615 62.75 146.25 58.3848 146.25 53C146.25 47.6152 150.615 43.25 156 43.25C161.385 43.25 165.75 47.6152 165.75 53ZM168 53C168 59.6275 162.627 65 156 65C149.373 65 144 59.6275 144 53C144 46.3726 149.373 41 156 41C162.627 41 168 46.3726 168 53ZM161.295 50.7955L162.091 50L160.5 48.409L159.705 49.2045L153.75 55.159L152.295 53.7045L151.5 52.909L149.909 54.5L150.705 55.2955L152.955 57.5455C153.394 57.9848 154.106 57.9848 154.545 57.5455L161.295 50.7955Z" fill="#28A745"/>
+    </g>
+    <path d="M12 63C17.5228 63 22 58.5228 22 53C22 47.4772 17.5228 43 12 43C6.47715 43 2 47.4772 2 53C2 58.5228 6.47715 63 12 63Z" stroke="#D73A49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M15 50L9 56" stroke="#D73A49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9 50L15 56" stroke="#D73A49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="100.829" y="13.0707" width="5" height="5" rx="2.5" fill="#181927"/>
+    <defs>
+        <clipPath id="clip0_273_1271">
+            <rect width="24" height="24" fill="white" transform="translate(144 41)"/>
+        </clipPath>
+    </defs>
+</svg>

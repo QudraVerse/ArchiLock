@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2371.86 1540.18">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #626f66;
+      }
+
+      .cls-3 {
+        fill: #838d7e;
+      }
+
+      .cls-4 {
+        fill: #ced6c8;
+      }
+
+      .cls-5 {
+        font-family: Montserrat-ExtraBold, Montserrat;
+        font-weight: 700;
+      }
+
+      .cls-6 {
+        font-family: Montserrat-Regular, Montserrat;
+      }
+
+      .cls-7 {
+        fill: #9fa88a;
+      }
+
+      .cls-2 {
+        font-size: 359.8px;
+      }
+
+      .cls-8 {
+        fill: #ccd9c2;
+      }
+
+      .cls-9 {
+        fill: #d3d6d0;
+      }
+    </style>
+  </defs>
+  <g id="Calque_1-2" data-name="Calque 1">
+    <g>
+      <g>
+        <polygon class="cls-1" points="2111.71 169.74 2370.61 18.76 2371.86 1000.11 2113.58 847.89 2111.71 169.74"/>
+        <polygon class="cls-3" points="1834.15 231.11 2094.26 18.52 2095.32 1000.35 1833.28 786.7 1834.15 231.11"/>
+        <polygon class="cls-7" points="1584.77 285.43 1815.25 16.05 1816.31 1002.82 1586.36 727.44 1584.77 285.43"/>
+        <polygon class="cls-8" points="1364.7 396.54 1565.55 16.05 1566.62 1002.82 1366.3 626.21 1364.7 396.54"/>
+        <polygon class="cls-4" points="1217.52 464.44 1344.29 0 1345.35 1018.87 1219.11 560.78 1217.52 464.44"/>
+        <rect class="cls-9" x="1172.83" y="21.15" width="26.02" height="976.57" rx="2.22" ry="2.22"/>
+        <polygon class="cls-1" points="260.15 169.74 1.25 18.76 0 1000.11 258.28 847.89 260.15 169.74"/>
+        <polygon class="cls-3" points="537.71 231.11 277.6 18.52 276.54 1000.35 538.59 786.7 537.71 231.11"/>
+        <polygon class="cls-7" points="787.09 285.43 556.61 16.05 555.55 1002.82 785.5 727.44 787.09 285.43"/>
+        <polygon class="cls-8" points="1007.16 396.54 806.31 16.05 805.25 1002.82 1005.56 626.21 1007.16 396.54"/>
+        <polygon class="cls-4" points="1154.35 464.44 1027.57 0 1026.51 1018.87 1152.75 560.78 1154.35 464.44"/>
+      </g>
+      <text class="cls-2" transform="translate(148.15 1443.75)"><tspan class="cls-5" x="0" y="0">ARCHI</tspan><tspan class="cls-6" x="1226.57" y="0">DOC</tspan></text>
+    </g>
+  </g>
+</svg>
